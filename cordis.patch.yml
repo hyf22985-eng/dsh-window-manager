@@ -1,0 +1,7 @@
+# dsh-window-manager —— bundle patch
+#
+# 只挂一行。宿主半（index.js）什么都不做；
+# 客户端半（client.js）在右下角放一个「浮窗」按钮，点开就是悬浮窗列表。
+- insert:
+    - id: window-manager
+      name: dsh-window-manager
