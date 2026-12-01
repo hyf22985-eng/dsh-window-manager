@@ -1,0 +1,54 @@
+{
+  "name": "dsh-window-manager",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DSH 主页悬浮窗管理：插件装多了，桌面浮窗一团乱。点一下就把不用的藏起来，再点一下放回来。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "window",
+    "widget",
+    "floating",
+    "manager",
+    "overlay"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "default": "./index.js"
+    },
+    "./client": {
+      "default": "./client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    },
+    "manifestVersion": 1
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.1"
+  },
+  "meta": {
+    "title": "DSH主页悬浮窗管理",
+    "description": "桌面上浮着好几个插件的小窗，点一下就能藏起来，再点一下放回来。"
+  }
+}
